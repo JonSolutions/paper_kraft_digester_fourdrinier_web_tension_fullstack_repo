@@ -116,4 +116,57 @@
       "governing_equation": "Kappa = alpha_wood - beta_wood * log10(H_factor * (EA_effective_",
       "law_coefficient": 24.5,
       "kalman_process_noise_q": 0.016,
-      
+      "kalman_measurement_noise_r": 0.408,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 5,
+      "subsystem_slug": "sectional_draw_tension",
+      "subsystem_class": "ViscoelasticWebSpan",
+      "primary_metric": "web_tension_n_per_m",
+      "secondary_metric": "draw_strain_epsilon_pct",
+      "nominal_setpoint": 340.0,
+      "tolerance_band": 4.2,
+      "governing_law": "VroomHFactorDelignificationIntegral",
+      "governing_equation": "H_factor = int_0^t_cook exp(43.20 - 16115.0 / T_Kelvin(t)) dt_ho",
+      "law_coefficient": 1250.0,
+      "kalman_process_noise_q": 0.168,
+      "kalman_measurement_noise_r": 4.284,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 6,
+      "subsystem_slug": "yankee_hood_impingement",
+      "subsystem_class": "SteamHeatedDryerCan",
+      "primary_metric": "pocket_humidity_g_kg",
+      "secondary_metric": "evaporation_rate_kg_m2h",
+      "nominal_setpoint": 38.0,
+      "tolerance_band": 0.5,
+      "governing_law": "BrandenburgMultiSpanWebTension",
+      "governing_equation": "d(T_i)/dt = (E_mod*A_web / L_i)*(V_i - V_{i-1}) + (V_{i-1}/L_i)*",
+      "law_coefficient": 340.0,
+      "kalman_process_noise_q": 0.02,
+      "kalman_measurement_noise_r": 0.51,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
