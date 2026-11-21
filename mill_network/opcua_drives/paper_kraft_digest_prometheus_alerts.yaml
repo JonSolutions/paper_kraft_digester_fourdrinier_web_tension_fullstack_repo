@@ -144,3 +144,6 @@ groups:
         for: "15s"
         labels:
           severity: "warning"
+          subsystem: "SteamHeatedDryerCan"
+        annotations:
+          summary: "SteamHeatedDryerCan anomaly score exceeded 3.5 sigma"
