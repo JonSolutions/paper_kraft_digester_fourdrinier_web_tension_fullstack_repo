@@ -131,3 +131,7 @@ paths:
       responses:
         "200":
           description: "Deterministic state vector for ExtendedNipFeltPress"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ExtendedNipFeltPressResponse"
