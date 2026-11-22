@@ -241,3 +241,14 @@
         0.76
       ],
       "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 10,
+      "subsystem_slug": "calender_thermoroll_nip",
+      "subsystem_class": "ZoneCrownCalender",
+      "primary_metric": "parker_print_surf_um",
+      "secondary_metric": "caliper_thickness_um",
+      "nominal_setpoint": 98.0,
+      "tolerance_band": 0.85,
+      "governing_law": "BrandenburgMultiSpanWebTension",
+      "governing_equation": "d(T_i)/dt = (E_mod*A_web / L_i)*(V_i - V_{i-1}) + (V_{i-1}/L_i)*",
