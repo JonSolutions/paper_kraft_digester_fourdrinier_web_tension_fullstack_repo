@@ -135,3 +135,8 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ExtendedNipFeltPressResponse"
+    post:
+      operationId: "ingestExtendedNipFeltPressFrame"
+      summary: "Ingest high-rate sensor frame for ExtendedNipFeltPress"
+      requestBody:
+        required: true
