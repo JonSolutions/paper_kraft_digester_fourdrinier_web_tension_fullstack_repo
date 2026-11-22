@@ -196,3 +196,13 @@ groups:
         for: "15s"
         labels:
           severity: "warning"
+          subsystem: "SevenEffectFallingFilm"
+        annotations:
+          summary: "SevenEffectFallingFilm anomaly score exceeded 3.5 sigma"
+          description: "Metric firing_solids_wt_pct drifted from baseline 74.2 (tol 0.35)."
+      - alert: "SevenEffectFallingFilmSafetyInterlockLatched"
+        expr: "paper_kraft_di_black_liquor_evaporator_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "SevenEffectFallingFilm"
