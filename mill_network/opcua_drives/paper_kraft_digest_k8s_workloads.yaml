@@ -268,3 +268,7 @@ spec:
   selector:
     matchLabels:
       app: "black-liquor-evaporator-worker"
+  template:
+    metadata:
+      labels:
+        app: "black-liquor-evaporator-worker"
