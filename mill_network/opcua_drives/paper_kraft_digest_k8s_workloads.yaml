@@ -237,3 +237,6 @@ spec:
       labels:
         app: "qcs-krypton-beta-gauge-worker"
         subsystem: "TraversingBasisScanner"
+    spec:
+      containers:
+        - name: "qcs-krypton-beta-gauge-worker"
