@@ -200,3 +200,20 @@ spec:
     metadata:
       labels:
         app: "yankee-hood-impingement-worker"
+        subsystem: "SteamHeatedDryerCan"
+    spec:
+      containers:
+        - name: "yankee-hood-impingement-worker"
+          image: "registry.local/paper_kraft_dige/yankee-hood-impingement-worker:2026.4"
+          ports:
+            - containerPort: 8106
+          env:
+            - name: "NOMINAL_SETPOINT"
+              value: "38.0"
+            - name: "NOMINAL_TOLERANCE"
+              value: "0.5"
+            - name: "PRIMARY_METRIC_NAME"
+              value: "pocket_humidity_g_kg"
+          resources:
+            requests:
+              cpu: "500m"
