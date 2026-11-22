@@ -264,3 +264,26 @@
         0.76
       ],
       "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 11,
+      "subsystem_slug": "ecf_chlorine_dioxide",
+      "subsystem_class": "D0EpD1BleachTower",
+      "primary_metric": "iso_brightness_pct",
+      "secondary_metric": "aox_effluent_kg_adt",
+      "nominal_setpoint": 89.5,
+      "tolerance_band": 0.22,
+      "governing_law": "HeadboxJetToWireBernoulli",
+      "governing_equation": "R_jw = sqrt(2 * g * H_total_headbox_head) / V_forming_wire",
+      "law_coefficient": 1.02,
+      "kalman_process_noise_q": 0.0088,
+      "kalman_measurement_noise_r": 0.2244,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
