@@ -273,3 +273,6 @@ spec:
       labels:
         app: "black-liquor-evaporator-worker"
         subsystem: "SevenEffectFallingFilm"
+    spec:
+      containers:
+        - name: "black-liquor-evaporator-worker"
