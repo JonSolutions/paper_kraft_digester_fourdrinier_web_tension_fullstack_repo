@@ -193,3 +193,51 @@
         0.88,
         0.82,
         0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 8,
+      "subsystem_slug": "black_liquor_evaporator",
+      "subsystem_class": "SevenEffectFallingFilm",
+      "primary_metric": "firing_solids_wt_pct",
+      "secondary_metric": "tall_oil_soap_skimmed",
+      "nominal_setpoint": 74.2,
+      "tolerance_band": 0.35,
+      "governing_law": "HattonKappaNumberRegression",
+      "governing_equation": "Kappa = alpha_wood - beta_wood * log10(H_factor * (EA_effective_",
+      "law_coefficient": 24.5,
+      "kalman_process_noise_q": 0.014,
+      "kalman_measurement_noise_r": 0.357,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 9,
+      "subsystem_slug": "tomlinson_recovery_boil",
+      "subsystem_class": "SmeltRecoveryBoiler",
+      "primary_metric": "sulfidity_white_liquor",
+      "secondary_metric": "reduction_efficiency_pct",
+      "nominal_setpoint": 94.5,
+      "tolerance_band": 0.2,
+      "governing_law": "VroomHFactorDelignificationIntegral",
+      "governing_equation": "H_factor = int_0^t_cook exp(43.20 - 16115.0 / T_Kelvin(t)) dt_ho",
+      "law_coefficient": 1250.0,
+      "kalman_process_noise_q": 0.008,
+      "kalman_measurement_noise_r": 0.204,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
