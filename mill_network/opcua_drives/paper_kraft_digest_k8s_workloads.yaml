@@ -218,3 +218,21 @@ spec:
             requests:
               cpu: "500m"
               memory: "512Mi"
+            limits:
+              cpu: "2000m"
+              memory: "2048Mi"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: "qcs-krypton-beta-gauge-worker"
+  namespace: "paper-kraft-digester-fourdrinier-web-tension-prod"
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: "qcs-krypton-beta-gauge-worker"
+  template:
+    metadata:
+      labels:
+        app: "qcs-krypton-beta-gauge-worker"
