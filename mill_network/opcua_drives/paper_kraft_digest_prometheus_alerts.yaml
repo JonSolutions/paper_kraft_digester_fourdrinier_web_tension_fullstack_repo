@@ -182,3 +182,4 @@ groups:
           subsystem: "TraversingBasisScanner"
         annotations:
           summary: "CRITICAL: TraversingBasisScanner safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on qcs_krypton_beta_gauge."
