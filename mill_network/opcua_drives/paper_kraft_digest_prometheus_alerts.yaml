@@ -174,3 +174,4 @@ groups:
         annotations:
           summary: "TraversingBasisScanner anomaly score exceeded 3.5 sigma"
           description: "Metric conditioned_grammage_gsm drifted from baseline 75.0 (tol 0.25)."
+      - alert: "TraversingBasisScannerSafetyInterlockLatched"
