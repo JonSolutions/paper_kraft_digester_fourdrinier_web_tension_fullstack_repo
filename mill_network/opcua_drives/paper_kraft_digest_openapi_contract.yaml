@@ -188,3 +188,7 @@ paths:
       summary: "Retrieve real-time Kalman state for SteamHeatedDryerCan"
       parameters:
         - name: "facility_node_id"
+          in: "query"
+          required: true
+          schema:
+            type: "string"
