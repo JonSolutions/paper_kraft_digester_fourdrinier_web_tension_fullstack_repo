@@ -272,3 +272,4 @@ spec:
     metadata:
       labels:
         app: "black-liquor-evaporator-worker"
+        subsystem: "SevenEffectFallingFilm"
