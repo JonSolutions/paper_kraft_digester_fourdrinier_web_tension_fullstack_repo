@@ -210,3 +210,7 @@ paths:
       summary: "Ingest high-rate sensor frame for SteamHeatedDryerCan"
       requestBody:
         required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SteamHeatedDryerCanFrameRequest"
