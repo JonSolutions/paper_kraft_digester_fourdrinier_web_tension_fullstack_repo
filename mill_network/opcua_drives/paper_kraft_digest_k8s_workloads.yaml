@@ -265,3 +265,6 @@ metadata:
   namespace: "paper-kraft-digester-fourdrinier-web-tension-prod"
 spec:
   replicas: 3
+  selector:
+    matchLabels:
+      app: "black-liquor-evaporator-worker"
