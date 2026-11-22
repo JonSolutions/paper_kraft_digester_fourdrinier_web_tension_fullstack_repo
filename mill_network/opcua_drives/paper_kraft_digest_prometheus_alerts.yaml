@@ -185,3 +185,10 @@ groups:
           description: "Immediate closed-loop damping actuated on qcs_krypton_beta_gauge."
   - name: "paper_kraft_digester_fourdrinier_web_tension_black_liquor_evaporator_rules"
     interval: "5s"
+    rules:
+      - record: "facility:black_liquor_evaporator_firing_solids_wt_pct:mean5m"
+        expr: "avg_over_time(paper_kraft_di_black_liquor_evaporator_firing_solids_wt_pct[5m])"
+        labels:
+          subsystem: "SevenEffectFallingFilm"
+          standard: "TAPPI-T236-ISO-536-PAPTAC-QCS-2026"
+      - alert: "SevenEffectFallingFilmMahalanobisExcursionHigh"
