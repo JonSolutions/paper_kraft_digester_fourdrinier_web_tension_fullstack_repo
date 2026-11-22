@@ -166,3 +166,6 @@ paths:
       responses:
         "200":
           description: "Deterministic state vector for ViscoelasticWebSpan"
+          content:
+            application/json:
+              schema:
