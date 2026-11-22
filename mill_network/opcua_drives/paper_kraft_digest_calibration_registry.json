@@ -287,3 +287,24 @@
         0.76
       ],
       "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 12,
+      "subsystem_slug": "pope_reel_winder_tnt",
+      "subsystem_class": "TwoDrumSlitterWinder",
+      "primary_metric": "wound_in_tension_kpa",
+      "secondary_metric": "crepe_ratio_pct",
+      "nominal_setpoint": 18.5,
+      "tolerance_band": 0.3,
+      "governing_law": "HattonKappaNumberRegression",
+      "governing_equation": "Kappa = alpha_wood - beta_wood * log10(H_factor * (EA_effective_",
+      "law_coefficient": 24.5,
+      "kalman_process_noise_q": 0.012,
+      "kalman_measurement_noise_r": 0.306,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
