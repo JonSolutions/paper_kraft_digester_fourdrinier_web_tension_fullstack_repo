@@ -214,3 +214,8 @@ paths:
           application/json:
             schema:
               $ref: "#/components/schemas/SteamHeatedDryerCanFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+  /subsystems/qcs_krypton_beta_gauge/telemetry:
+    get:
