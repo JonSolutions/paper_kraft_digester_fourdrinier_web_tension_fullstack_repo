@@ -157,3 +157,7 @@ groups:
         annotations:
           summary: "CRITICAL: SteamHeatedDryerCan safety interlock tripped"
           description: "Immediate closed-loop damping actuated on yankee_hood_impingement."
+  - name: "paper_kraft_digester_fourdrinier_web_tension_qcs_krypton_beta_gauge_rules"
+    interval: "5s"
+    rules:
+      - record: "facility:qcs_krypton_beta_gauge_conditioned_grammage_gsm:mean5m"
