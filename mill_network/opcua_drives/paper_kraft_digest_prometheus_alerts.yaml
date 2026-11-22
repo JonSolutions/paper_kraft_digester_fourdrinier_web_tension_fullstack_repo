@@ -183,3 +183,4 @@ groups:
         annotations:
           summary: "CRITICAL: TraversingBasisScanner safety interlock tripped"
           description: "Immediate closed-loop damping actuated on qcs_krypton_beta_gauge."
+  - name: "paper_kraft_digester_fourdrinier_web_tension_black_liquor_evaporator_rules"
