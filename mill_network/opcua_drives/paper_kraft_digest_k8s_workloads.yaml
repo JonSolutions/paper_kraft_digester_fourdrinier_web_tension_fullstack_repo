@@ -240,3 +240,16 @@ spec:
     spec:
       containers:
         - name: "qcs-krypton-beta-gauge-worker"
+          image: "registry.local/paper_kraft_dige/qcs-krypton-beta-gauge-worker:2026.4"
+          ports:
+            - containerPort: 8107
+          env:
+            - name: "NOMINAL_SETPOINT"
+              value: "75.0"
+            - name: "NOMINAL_TOLERANCE"
+              value: "0.25"
+            - name: "PRIMARY_METRIC_NAME"
+              value: "conditioned_grammage_gsm"
+          resources:
+            requests:
+              cpu: "500m"
