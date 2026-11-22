@@ -177,3 +177,8 @@ groups:
       - alert: "TraversingBasisScannerSafetyInterlockLatched"
         expr: "paper_kraft_di_qcs_krypton_beta_gauge_interlock_latched == 1"
         for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "TraversingBasisScanner"
+        annotations:
+          summary: "CRITICAL: TraversingBasisScanner safety interlock tripped"
