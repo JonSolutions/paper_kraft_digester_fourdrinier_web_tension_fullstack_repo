@@ -147,3 +147,13 @@ groups:
           subsystem: "SteamHeatedDryerCan"
         annotations:
           summary: "SteamHeatedDryerCan anomaly score exceeded 3.5 sigma"
+          description: "Metric pocket_humidity_g_kg drifted from baseline 38.0 (tol 0.5)."
+      - alert: "SteamHeatedDryerCanSafetyInterlockLatched"
+        expr: "paper_kraft_di_yankee_hood_impingement_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "SteamHeatedDryerCan"
+        annotations:
+          summary: "CRITICAL: SteamHeatedDryerCan safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on yankee_hood_impingement."
