@@ -206,3 +206,7 @@ groups:
         labels:
           severity: "critical"
           subsystem: "SevenEffectFallingFilm"
+        annotations:
+          summary: "CRITICAL: SevenEffectFallingFilm safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on black_liquor_evaporator."
+  - name: "paper_kraft_digester_fourdrinier_web_tension_tomlinson_recovery_boil_rules"
