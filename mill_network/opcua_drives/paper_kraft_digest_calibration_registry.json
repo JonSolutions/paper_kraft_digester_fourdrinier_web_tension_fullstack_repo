@@ -252,3 +252,15 @@
       "tolerance_band": 0.85,
       "governing_law": "BrandenburgMultiSpanWebTension",
       "governing_equation": "d(T_i)/dt = (E_mod*A_web / L_i)*(V_i - V_{i-1}) + (V_{i-1}/L_i)*",
+      "law_coefficient": 340.0,
+      "kalman_process_noise_q": 0.034,
+      "kalman_measurement_noise_r": 0.867,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
