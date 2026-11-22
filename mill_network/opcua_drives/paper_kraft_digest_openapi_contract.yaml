@@ -169,3 +169,20 @@ paths:
           content:
             application/json:
               schema:
+                $ref: "#/components/schemas/ViscoelasticWebSpanResponse"
+    post:
+      operationId: "ingestViscoelasticWebSpanFrame"
+      summary: "Ingest high-rate sensor frame for ViscoelasticWebSpan"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ViscoelasticWebSpanFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+  /subsystems/yankee_hood_impingement/telemetry:
+    get:
+      operationId: "getSteamHeatedDryerCanTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for SteamHeatedDryerCan"
