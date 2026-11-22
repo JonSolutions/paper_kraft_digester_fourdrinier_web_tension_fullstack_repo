@@ -276,3 +276,14 @@ spec:
     spec:
       containers:
         - name: "black-liquor-evaporator-worker"
+          image: "registry.local/paper_kraft_dige/black-liquor-evaporator-worker:2026.4"
+          ports:
+            - containerPort: 8108
+          env:
+            - name: "NOMINAL_SETPOINT"
+              value: "74.2"
+            - name: "NOMINAL_TOLERANCE"
+              value: "0.35"
+            - name: "PRIMARY_METRIC_NAME"
+              value: "firing_solids_wt_pct"
+          resources:
