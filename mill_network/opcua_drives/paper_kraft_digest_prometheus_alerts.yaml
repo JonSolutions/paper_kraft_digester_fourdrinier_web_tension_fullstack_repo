@@ -280,3 +280,15 @@ groups:
           description: "Metric iso_brightness_pct drifted from baseline 89.5 (tol 0.22)."
       - alert: "D0EpD1BleachTowerSafetyInterlockLatched"
         expr: "paper_kraft_di_ecf_chlorine_dioxide_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "D0EpD1BleachTower"
+        annotations:
+          summary: "CRITICAL: D0EpD1BleachTower safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on ecf_chlorine_dioxide."
+  - name: "paper_kraft_digester_fourdrinier_web_tension_pope_reel_winder_tnt_rules"
+    interval: "5s"
+    rules:
+      - record: "facility:pope_reel_winder_tnt_wound_in_tension_kpa:mean5m"
+        expr: "avg_over_time(paper_kraft_di_pope_reel_winder_tnt_wound_in_tension_kpa[5m])"
