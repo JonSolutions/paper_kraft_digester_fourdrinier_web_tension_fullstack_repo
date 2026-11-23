@@ -277,3 +277,4 @@ paths:
                 $ref: "#/components/schemas/SevenEffectFallingFilmResponse"
     post:
       operationId: "ingestSevenEffectFallingFilmFrame"
+      summary: "Ingest high-rate sensor frame for SevenEffectFallingFilm"
