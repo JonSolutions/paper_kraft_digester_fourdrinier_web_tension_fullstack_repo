@@ -245,3 +245,9 @@ groups:
           standard: "TAPPI-T236-ISO-536-PAPTAC-QCS-2026"
       - alert: "ZoneCrownCalenderMahalanobisExcursionHigh"
         expr: "paper_kraft_di_calender_thermoroll_nip_mahalanobis_score > 3.5"
+        for: "15s"
+        labels:
+          severity: "warning"
+          subsystem: "ZoneCrownCalender"
+        annotations:
+          summary: "ZoneCrownCalender anomaly score exceeded 3.5 sigma"
