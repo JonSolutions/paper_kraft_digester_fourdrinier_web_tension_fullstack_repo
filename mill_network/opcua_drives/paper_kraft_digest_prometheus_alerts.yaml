@@ -265,3 +265,4 @@ groups:
     interval: "5s"
     rules:
       - record: "facility:ecf_chlorine_dioxide_iso_brightness_pct:mean5m"
+        expr: "avg_over_time(paper_kraft_di_ecf_chlorine_dioxide_iso_brightness_pct[5m])"
