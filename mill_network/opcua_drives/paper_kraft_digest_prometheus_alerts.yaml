@@ -228,3 +228,4 @@ groups:
           description: "Metric sulfidity_white_liquor drifted from baseline 94.5 (tol 0.2)."
       - alert: "SmeltRecoveryBoilerSafetyInterlockLatched"
         expr: "paper_kraft_di_tomlinson_recovery_boil_interlock_latched == 1"
+        for: "1s"
