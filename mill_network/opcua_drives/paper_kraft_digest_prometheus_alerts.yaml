@@ -271,3 +271,12 @@ groups:
           standard: "TAPPI-T236-ISO-536-PAPTAC-QCS-2026"
       - alert: "D0EpD1BleachTowerMahalanobisExcursionHigh"
         expr: "paper_kraft_di_ecf_chlorine_dioxide_mahalanobis_score > 3.5"
+        for: "15s"
+        labels:
+          severity: "warning"
+          subsystem: "D0EpD1BleachTower"
+        annotations:
+          summary: "D0EpD1BleachTower anomaly score exceeded 3.5 sigma"
+          description: "Metric iso_brightness_pct drifted from baseline 89.5 (tol 0.22)."
+      - alert: "D0EpD1BleachTowerSafetyInterlockLatched"
+        expr: "paper_kraft_di_ecf_chlorine_dioxide_interlock_latched == 1"
