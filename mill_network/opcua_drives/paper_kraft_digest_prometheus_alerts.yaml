@@ -251,3 +251,4 @@ groups:
           subsystem: "ZoneCrownCalender"
         annotations:
           summary: "ZoneCrownCalender anomaly score exceeded 3.5 sigma"
+          description: "Metric parker_print_surf_um drifted from baseline 98.0 (tol 0.85)."
