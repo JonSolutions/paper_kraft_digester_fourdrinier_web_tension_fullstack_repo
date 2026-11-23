@@ -226,3 +226,5 @@ groups:
         annotations:
           summary: "SmeltRecoveryBoiler anomaly score exceeded 3.5 sigma"
           description: "Metric sulfidity_white_liquor drifted from baseline 94.5 (tol 0.2)."
+      - alert: "SmeltRecoveryBoilerSafetyInterlockLatched"
+        expr: "paper_kraft_di_tomlinson_recovery_boil_interlock_latched == 1"
