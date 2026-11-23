@@ -240,3 +240,5 @@ groups:
     rules:
       - record: "facility:calender_thermoroll_nip_parker_print_surf_um:mean5m"
         expr: "avg_over_time(paper_kraft_di_calender_thermoroll_nip_parker_print_surf_um[5m])"
+        labels:
+          subsystem: "ZoneCrownCalender"
