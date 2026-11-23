@@ -223,3 +223,5 @@ paths:
       summary: "Retrieve real-time Kalman state for TraversingBasisScanner"
       parameters:
         - name: "facility_node_id"
+          in: "query"
+          required: true
