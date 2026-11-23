@@ -223,3 +223,6 @@ groups:
         labels:
           severity: "warning"
           subsystem: "SmeltRecoveryBoiler"
+        annotations:
+          summary: "SmeltRecoveryBoiler anomaly score exceeded 3.5 sigma"
+          description: "Metric sulfidity_white_liquor drifted from baseline 94.5 (tol 0.2)."
