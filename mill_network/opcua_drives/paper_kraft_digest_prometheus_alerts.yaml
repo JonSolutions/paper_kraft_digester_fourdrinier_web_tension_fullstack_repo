@@ -262,3 +262,4 @@ groups:
           summary: "CRITICAL: ZoneCrownCalender safety interlock tripped"
           description: "Immediate closed-loop damping actuated on calender_thermoroll_nip."
   - name: "paper_kraft_digester_fourdrinier_web_tension_ecf_chlorine_dioxide_rules"
+    interval: "5s"
