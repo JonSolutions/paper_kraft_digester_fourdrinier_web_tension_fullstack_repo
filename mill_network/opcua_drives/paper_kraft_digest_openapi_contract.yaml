@@ -219,3 +219,5 @@ paths:
           description: "Frame accepted into EKF solver pipeline"
   /subsystems/qcs_krypton_beta_gauge/telemetry:
     get:
+      operationId: "getTraversingBasisScannerTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for TraversingBasisScanner"
