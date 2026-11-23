@@ -253,3 +253,12 @@ groups:
           summary: "ZoneCrownCalender anomaly score exceeded 3.5 sigma"
           description: "Metric parker_print_surf_um drifted from baseline 98.0 (tol 0.85)."
       - alert: "ZoneCrownCalenderSafetyInterlockLatched"
+        expr: "paper_kraft_di_calender_thermoroll_nip_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "ZoneCrownCalender"
+        annotations:
+          summary: "CRITICAL: ZoneCrownCalender safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on calender_thermoroll_nip."
+  - name: "paper_kraft_digester_fourdrinier_web_tension_ecf_chlorine_dioxide_rules"
