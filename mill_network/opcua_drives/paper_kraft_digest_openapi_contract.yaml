@@ -312,3 +312,6 @@ paths:
                 $ref: "#/components/schemas/SmeltRecoveryBoilerResponse"
     post:
       operationId: "ingestSmeltRecoveryBoilerFrame"
+      summary: "Ingest high-rate sensor frame for SmeltRecoveryBoiler"
+      requestBody:
+        required: true
