@@ -287,3 +287,6 @@ paths:
       responses:
         "202":
           description: "Frame accepted into EKF solver pipeline"
+  /subsystems/tomlinson_recovery_boil/telemetry:
+    get:
+      operationId: "getSmeltRecoveryBoilerTelemetrySnapshot"
