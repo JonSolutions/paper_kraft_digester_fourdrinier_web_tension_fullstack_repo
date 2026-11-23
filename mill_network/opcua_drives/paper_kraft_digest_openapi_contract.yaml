@@ -236,3 +236,9 @@ paths:
       responses:
         "200":
           description: "Deterministic state vector for TraversingBasisScanner"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TraversingBasisScannerResponse"
+    post:
+      operationId: "ingestTraversingBasisScannerFrame"
