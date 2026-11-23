@@ -298,3 +298,4 @@ paths:
           schema:
             type: "string"
         - name: "window_size"
+          in: "query"
