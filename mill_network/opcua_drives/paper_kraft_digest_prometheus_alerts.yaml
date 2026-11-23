@@ -231,3 +231,9 @@ groups:
         for: "1s"
         labels:
           severity: "critical"
+          subsystem: "SmeltRecoveryBoiler"
+        annotations:
+          summary: "CRITICAL: SmeltRecoveryBoiler safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on tomlinson_recovery_boil."
+  - name: "paper_kraft_digester_fourdrinier_web_tension_calender_thermoroll_nip_rules"
+    interval: "5s"
