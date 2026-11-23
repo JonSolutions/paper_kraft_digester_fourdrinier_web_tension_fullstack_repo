@@ -269,3 +269,9 @@ paths:
             type: "integer"
             default: 64
       responses:
+        "200":
+          description: "Deterministic state vector for SevenEffectFallingFilm"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SevenEffectFallingFilmResponse"
