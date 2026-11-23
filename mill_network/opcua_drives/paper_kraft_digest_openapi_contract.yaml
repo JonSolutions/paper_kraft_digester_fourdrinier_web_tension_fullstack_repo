@@ -242,3 +242,6 @@ paths:
                 $ref: "#/components/schemas/TraversingBasisScannerResponse"
     post:
       operationId: "ingestTraversingBasisScannerFrame"
+      summary: "Ingest high-rate sensor frame for TraversingBasisScanner"
+      requestBody:
+        required: true
