@@ -315,3 +315,14 @@ paths:
       summary: "Ingest high-rate sensor frame for SmeltRecoveryBoiler"
       requestBody:
         required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SmeltRecoveryBoilerFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+  /subsystems/calender_thermoroll_nip/telemetry:
+    get:
+      operationId: "getZoneCrownCalenderTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for ZoneCrownCalender"
