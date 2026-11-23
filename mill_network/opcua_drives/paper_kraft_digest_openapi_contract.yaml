@@ -275,3 +275,5 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SevenEffectFallingFilmResponse"
+    post:
+      operationId: "ingestSevenEffectFallingFilmFrame"
