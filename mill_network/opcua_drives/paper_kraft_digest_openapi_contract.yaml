@@ -326,3 +326,4 @@ paths:
     get:
       operationId: "getZoneCrownCalenderTelemetrySnapshot"
       summary: "Retrieve real-time Kalman state for ZoneCrownCalender"
+      parameters:
