@@ -290,3 +290,6 @@ paths:
   /subsystems/tomlinson_recovery_boil/telemetry:
     get:
       operationId: "getSmeltRecoveryBoilerTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for SmeltRecoveryBoiler"
+      parameters:
+        - name: "facility_node_id"
