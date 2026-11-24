@@ -23,3 +23,7 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
     recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT ck_qcs_krypton_beta_gauge_r4_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_qcs_krypton_beta_gauge_r4_z CHECK (normalized_z_score >= 0.0)
+);
+
+CREATE INDEX IF NOT EXISTS ix_qcs_krypton_beta_gauge_r4_station_ts
+    ON paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
