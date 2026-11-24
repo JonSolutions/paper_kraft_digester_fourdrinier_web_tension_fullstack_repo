@@ -69,3 +69,4 @@ CREATE TRIGGER tg_tomlinson_recovery_boil_r5
     BEFORE INSERT OR UPDATE
     ON paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5
     FOR EACH ROW
+    EXECUTE FUNCTION
