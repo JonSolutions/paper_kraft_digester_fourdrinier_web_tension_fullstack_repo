@@ -34,3 +34,14 @@ CREATE INDEX IF NOT EXISTS ix_tomlinson_recovery_boil_r5_breaker
     (operating_mode, trip_breaker_engaged)
     WHERE trip_breaker_engaged = TRUE;
 
+CREATE OR REPLACE VIEW
+    paper_kraft_dige_rollup.vw_tomlinson_recovery_boil_r5_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(sulfidity_white_liquor) AS avg_sulfidity_white_liquor,
+    STDDEV_POP(sulfidity_white_liquor) AS sd_sulfidity_white_liquor,
+    AVG(reduction_efficiency_pct) AS avg_reduction_efficiency_pct,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
