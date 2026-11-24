@@ -54,3 +54,7 @@ RETURNS TRIGGER AS $$
 DECLARE
     v_rel_err DOUBLE PRECISION;
 BEGIN
+    v_rel_err := ABS(NEW.conditioned_grammage_gsm - (75.0)) / GREATEST(ABS(75.0), 1e-6);
+    IF v_rel_err > 45.000000 THEN
+        NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
