@@ -27,3 +27,4 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
 
 CREATE INDEX IF NOT EXISTS ix_qcs_krypton_beta_gauge_r4_station_ts
     ON paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
+    (station_code, captured_epoch_ms DESC);
