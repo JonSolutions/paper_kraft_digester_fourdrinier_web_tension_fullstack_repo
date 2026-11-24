@@ -62,3 +62,10 @@ BEGIN
     RETURN NEW;
 END;
 $$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_tomlinson_recovery_boil_r5
+    ON paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5;
+CREATE TRIGGER tg_tomlinson_recovery_boil_r5
+    BEFORE INSERT OR UPDATE
+    ON paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5
+    FOR EACH ROW
