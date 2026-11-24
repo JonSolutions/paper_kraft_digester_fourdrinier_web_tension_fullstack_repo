@@ -45,3 +45,4 @@ SELECT
     AVG(reduction_efficiency_pct) AS avg_reduction_efficiency_pct,
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5
