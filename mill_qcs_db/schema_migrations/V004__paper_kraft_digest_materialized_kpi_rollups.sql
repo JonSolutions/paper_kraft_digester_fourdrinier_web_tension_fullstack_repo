@@ -33,3 +33,15 @@ CREATE INDEX IF NOT EXISTS ix_qcs_krypton_beta_gauge_r4_breaker
     ON paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
     (operating_mode, trip_breaker_engaged)
     WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    paper_kraft_dige_rollup.vw_qcs_krypton_beta_gauge_r4_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(conditioned_grammage_gsm) AS avg_conditioned_grammage_gsm,
+    STDDEV_POP(conditioned_grammage_gsm) AS sd_conditioned_grammage_gsm,
+    AVG(moisture_streak_pct) AS avg_moisture_streak_pct,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
