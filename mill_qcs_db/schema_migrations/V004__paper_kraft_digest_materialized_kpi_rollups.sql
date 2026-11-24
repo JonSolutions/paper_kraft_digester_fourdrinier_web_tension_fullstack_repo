@@ -45,3 +45,4 @@ SELECT
     AVG(moisture_streak_pct) AS avg_moisture_streak_pct,
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
