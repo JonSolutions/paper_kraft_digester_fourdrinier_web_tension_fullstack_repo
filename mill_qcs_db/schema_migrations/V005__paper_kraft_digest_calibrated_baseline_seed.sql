@@ -31,4 +31,5 @@ CREATE INDEX IF NOT EXISTS ix_tomlinson_recovery_boil_r5_station_ts
 
 CREATE INDEX IF NOT EXISTS ix_tomlinson_recovery_boil_r5_breaker
     ON paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5
-    
+    (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
