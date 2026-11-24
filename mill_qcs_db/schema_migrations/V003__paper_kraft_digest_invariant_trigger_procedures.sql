@@ -23,3 +23,4 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
     recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT ck_sectional_draw_tension_r3_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_sectional_draw_tension_r3_z CHECK (normalized_z_score >= 0.0)
+);
