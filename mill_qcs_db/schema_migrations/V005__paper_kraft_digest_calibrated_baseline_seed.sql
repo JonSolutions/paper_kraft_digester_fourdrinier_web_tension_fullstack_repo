@@ -51,3 +51,11 @@ GROUP BY station_code, operating_mode;
 CREATE OR REPLACE FUNCTION
     paper_kraft_dige_domain.fn_guard_tomlinson_recovery_boil_r5()
 RETURNS TRIGGER AS $$
+DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.sulfidity_white_liquor - (94.5)) / GREATEST(ABS(94.5), 1e-6);
+    IF v_rel_err > 36.000000 THEN
+        NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
