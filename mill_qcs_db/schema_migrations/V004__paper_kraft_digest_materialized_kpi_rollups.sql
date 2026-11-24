@@ -47,3 +47,9 @@ SELECT
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
 FROM paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
 GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
+    paper_kraft_dige_domain.fn_guard_qcs_krypton_beta_gauge_r4()
+RETURNS TRIGGER AS $$
+DECLARE
+    v_rel_err DOUBLE PRECISION;
