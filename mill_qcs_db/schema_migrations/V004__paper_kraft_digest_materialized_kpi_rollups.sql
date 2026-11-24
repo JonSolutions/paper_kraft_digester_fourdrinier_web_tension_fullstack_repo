@@ -31,3 +31,5 @@ CREATE INDEX IF NOT EXISTS ix_qcs_krypton_beta_gauge_r4_station_ts
 
 CREATE INDEX IF NOT EXISTS ix_qcs_krypton_beta_gauge_r4_breaker
     ON paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4
+    (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
