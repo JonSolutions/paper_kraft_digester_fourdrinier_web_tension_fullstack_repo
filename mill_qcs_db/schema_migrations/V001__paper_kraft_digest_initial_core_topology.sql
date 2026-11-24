@@ -179,3 +179,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
     'STN-ISOTHE-R1-012', 1763600102400, 'CALIBRATION_SWEEP',
     24.714016, 5.677483, 0.214016,
     0.6115, FALSE, 'sha256:paper_kr_kamyr_co_r1_012'
+);
