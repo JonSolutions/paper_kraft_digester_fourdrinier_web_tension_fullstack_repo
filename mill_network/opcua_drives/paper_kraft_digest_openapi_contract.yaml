@@ -328,3 +328,24 @@ paths:
       summary: "Retrieve real-time Kalman state for ZoneCrownCalender"
       parameters:
         - name: "facility_node_id"
+          in: "query"
+          required: true
+          schema:
+            type: "string"
+        - name: "window_size"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            default: 64
+      responses:
+        "200":
+          description: "Deterministic state vector for ZoneCrownCalender"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ZoneCrownCalenderResponse"
+    post:
+      operationId: "ingestZoneCrownCalenderFrame"
+      summary: "Ingest high-rate sensor frame for ZoneCrownCalender"
+      requestBody:
