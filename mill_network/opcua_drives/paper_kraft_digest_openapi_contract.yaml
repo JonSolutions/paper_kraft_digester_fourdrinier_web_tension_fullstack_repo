@@ -384,3 +384,8 @@ paths:
       operationId: "ingestD0EpD1BleachTowerFrame"
       summary: "Ingest high-rate sensor frame for D0EpD1BleachTower"
       requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/D0EpD1BleachTowerFrameRequest"
