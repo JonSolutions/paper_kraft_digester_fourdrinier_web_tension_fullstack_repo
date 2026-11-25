@@ -349,3 +349,4 @@ paths:
       operationId: "ingestZoneCrownCalenderFrame"
       summary: "Ingest high-rate sensor frame for ZoneCrownCalender"
       requestBody:
+        required: true
