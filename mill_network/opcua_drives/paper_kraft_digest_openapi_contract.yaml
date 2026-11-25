@@ -376,3 +376,7 @@ paths:
       responses:
         "200":
           description: "Deterministic state vector for D0EpD1BleachTower"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/D0EpD1BleachTowerResponse"
