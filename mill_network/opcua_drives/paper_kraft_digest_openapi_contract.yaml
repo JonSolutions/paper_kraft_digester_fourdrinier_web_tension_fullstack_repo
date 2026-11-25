@@ -380,3 +380,6 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/D0EpD1BleachTowerResponse"
+    post:
+      operationId: "ingestD0EpD1BleachTowerFrame"
+      summary: "Ingest high-rate sensor frame for D0EpD1BleachTower"
