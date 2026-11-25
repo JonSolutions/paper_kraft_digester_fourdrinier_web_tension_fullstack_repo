@@ -383,3 +383,4 @@ paths:
     post:
       operationId: "ingestD0EpD1BleachTowerFrame"
       summary: "Ingest high-rate sensor frame for D0EpD1BleachTower"
+      requestBody:
