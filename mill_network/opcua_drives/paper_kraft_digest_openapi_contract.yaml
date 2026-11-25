@@ -350,3 +350,5 @@ paths:
       summary: "Ingest high-rate sensor frame for ZoneCrownCalender"
       requestBody:
         required: true
+        content:
+          application/json:
