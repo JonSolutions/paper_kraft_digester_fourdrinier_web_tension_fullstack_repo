@@ -307,3 +307,5 @@ groups:
       - alert: "TwoDrumSlitterWinderSafetyInterlockLatched"
         expr: "paper_kraft_di_pope_reel_winder_tnt_interlock_latched == 1"
         for: "1s"
+        labels:
+          severity: "critical"
