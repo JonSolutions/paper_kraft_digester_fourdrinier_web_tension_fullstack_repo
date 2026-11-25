@@ -354,3 +354,6 @@ paths:
           application/json:
             schema:
               $ref: "#/components/schemas/ZoneCrownCalenderFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
