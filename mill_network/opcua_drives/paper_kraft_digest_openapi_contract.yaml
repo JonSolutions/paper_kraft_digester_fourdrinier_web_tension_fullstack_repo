@@ -392,3 +392,7 @@ paths:
       responses:
         "202":
           description: "Frame accepted into EKF solver pipeline"
+  /subsystems/pope_reel_winder_tnt/telemetry:
+    get:
+      operationId: "getTwoDrumSlitterWinderTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for TwoDrumSlitterWinder"
