@@ -310,3 +310,6 @@ groups:
         labels:
           severity: "critical"
           subsystem: "TwoDrumSlitterWinder"
+        annotations:
+          summary: "CRITICAL: TwoDrumSlitterWinder safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on pope_reel_winder_tnt."
