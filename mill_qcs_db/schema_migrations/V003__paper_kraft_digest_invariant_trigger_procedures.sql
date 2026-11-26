@@ -34,3 +34,15 @@ CREATE INDEX IF NOT EXISTS ix_sectional_draw_tension_r3_breaker
     (operating_mode, trip_breaker_engaged)
     WHERE trip_breaker_engaged = TRUE;
 
+CREATE OR REPLACE VIEW
+    paper_kraft_dige_rollup.vw_sectional_draw_tension_r3_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(web_tension_n_per_m) AS avg_web_tension_n_per_m,
+    STDDEV_POP(web_tension_n_per_m) AS sd_web_tension_n_per_m,
+    AVG(draw_strain_epsilon_pct) AS avg_draw_strain_epsilon_pct,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
