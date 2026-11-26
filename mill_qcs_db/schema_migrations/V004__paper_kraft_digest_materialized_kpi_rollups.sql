@@ -208,3 +208,19 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     0.2731, FALSE, 'sha256:paper_kr_qcs_kryp_r4_015'
 );
 INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    conditioned_grammage_gsm, moisture_streak_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TRAVER-R4-016', 1763600403200, 'DYNAMIC_LOAD_STEP',
+    75.139614, 13.315799, 0.139614,
+    0.5585, FALSE, 'sha256:paper_kr_qcs_kryp_r4_016'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    conditioned_grammage_gsm, moisture_streak_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TRAVER-R4-017', 1763600403400, 'HARMONIC_MITIGATION',
+    75.162179, 13.307598, 0.162179,
+    0.6487, FALSE, 'sha256:paper_kr_qcs_kryp_r4_017'
