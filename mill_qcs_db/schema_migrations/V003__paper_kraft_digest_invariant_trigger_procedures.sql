@@ -32,3 +32,5 @@ CREATE INDEX IF NOT EXISTS ix_sectional_draw_tension_r3_station_ts
 CREATE INDEX IF NOT EXISTS ix_sectional_draw_tension_r3_breaker
     ON paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
     (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
