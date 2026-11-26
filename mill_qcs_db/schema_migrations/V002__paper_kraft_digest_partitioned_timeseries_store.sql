@@ -23,3 +23,4 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r
     recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT ck_fourdrinier_vacuum_foil_r2_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_fourdrinier_vacuum_foil_r2_z CHECK (normalized_z_score >= 0.0)
+);
