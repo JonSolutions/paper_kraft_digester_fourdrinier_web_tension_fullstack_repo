@@ -25,3 +25,4 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r
     CONSTRAINT ck_fourdrinier_vacuum_foil_r2_z CHECK (normalized_z_score >= 0.0)
 );
 
+CREATE INDEX IF NOT EXISTS ix_fourdrinier_vacuum_foil_r2_station_ts
