@@ -25,3 +25,9 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
     CONSTRAINT ck_sectional_draw_tension_r3_z CHECK (normalized_z_score >= 0.0)
 );
 
+CREATE INDEX IF NOT EXISTS ix_sectional_draw_tension_r3_station_ts
+    ON paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_sectional_draw_tension_r3_breaker
+    ON paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
