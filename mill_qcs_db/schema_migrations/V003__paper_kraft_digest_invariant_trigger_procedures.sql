@@ -47,3 +47,5 @@ SELECT
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
 FROM paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
 GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
