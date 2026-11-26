@@ -49,3 +49,4 @@ FROM paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
 GROUP BY station_code, operating_mode;
 
 CREATE OR REPLACE FUNCTION
+    paper_kraft_dige_domain.fn_guard_sectional_draw_tension_r3()
