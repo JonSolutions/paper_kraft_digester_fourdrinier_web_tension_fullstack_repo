@@ -26,3 +26,9 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r
 );
 
 CREATE INDEX IF NOT EXISTS ix_fourdrinier_vacuum_foil_r2_station_ts
+    ON paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_fourdrinier_vacuum_foil_r2_breaker
+    ON paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2
+    (operating_mode, trip_breaker_engaged)
