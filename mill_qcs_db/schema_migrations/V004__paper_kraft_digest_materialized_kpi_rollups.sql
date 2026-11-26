@@ -198,3 +198,13 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     74.973089, 13.301381, -0.026911,
     0.1076, FALSE, 'sha256:paper_kr_qcs_kryp_r4_014'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    conditioned_grammage_gsm, moisture_streak_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TRAVER-R4-015', 1763600403000, 'CALIBRATION_SWEEP',
+    75.068277, 13.313611, 0.068277,
+    0.2731, FALSE, 'sha256:paper_kr_qcs_kryp_r4_015'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
