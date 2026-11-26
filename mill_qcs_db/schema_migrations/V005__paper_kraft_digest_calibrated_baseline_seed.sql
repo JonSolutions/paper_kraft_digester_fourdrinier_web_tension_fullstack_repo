@@ -89,3 +89,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     'STN-SMELTR-R5-002', 1763600500400, 'CALIBRATION_SWEEP',
     94.489198, 16.231346, -0.010802,
     0.054, FALSE, 'sha256:paper_kr_tomlinso_r5_002'
+);
