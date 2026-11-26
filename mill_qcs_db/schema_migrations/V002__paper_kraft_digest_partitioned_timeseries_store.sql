@@ -32,3 +32,16 @@ CREATE INDEX IF NOT EXISTS ix_fourdrinier_vacuum_foil_r2_station_ts
 CREATE INDEX IF NOT EXISTS ix_fourdrinier_vacuum_foil_r2_breaker
     ON paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2
     (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    paper_kraft_dige_rollup.vw_fourdrinier_vacuum_foil_r2_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(first_pass_retention_pct) AS avg_first_pass_retention_pct,
+    STDDEV_POP(first_pass_retention_pct) AS sd_first_pass_retention_pct,
+    AVG(freeness_csf_ml) AS avg_freeness_csf_ml,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
