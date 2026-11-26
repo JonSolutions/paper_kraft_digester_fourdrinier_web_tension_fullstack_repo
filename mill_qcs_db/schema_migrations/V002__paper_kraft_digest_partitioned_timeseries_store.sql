@@ -19,3 +19,7 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r
     normalized_z_score DOUBLE PRECISION NOT NULL DEFAULT 0.0,
     trip_breaker_engaged BOOLEAN NOT NULL DEFAULT FALSE,
     audit_digest_sha256 VARCHAR(96) NOT NULL,
+    attributes_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+    recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT ck_fourdrinier_vacuum_foil_r2_ts CHECK (captured_epoch_ms > 0),
+    CONSTRAINT ck_fourdrinier_vacuum_foil_r2_z CHECK (normalized_z_score >= 0.0)
