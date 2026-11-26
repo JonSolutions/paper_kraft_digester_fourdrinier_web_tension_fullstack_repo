@@ -45,3 +45,4 @@ SELECT
     AVG(freeness_csf_ml) AS avg_freeness_csf_ml,
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2
