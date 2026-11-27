@@ -503,3 +503,4 @@ components:
         - "facility_node_id"
         - "timestamp_ms"
         - "first_pass_retention_pct"
+        - "freeness_csf_ml"
