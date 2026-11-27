@@ -55,3 +55,8 @@ DECLARE
     v_rel_err DOUBLE PRECISION;
 BEGIN
     v_rel_err := ABS(NEW.first_pass_retention_pct - (82.4)) / GREATEST(ABS(82.4), 1e-6);
+    IF v_rel_err > 81.000000 THEN
+        NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
+    RETURN NEW;
