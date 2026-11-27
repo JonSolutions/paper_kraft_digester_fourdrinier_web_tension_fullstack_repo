@@ -62,3 +62,8 @@ BEGIN
     RETURN NEW;
 END;
 $$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_sectional_draw_tension_r3
+    ON paper_kraft_dige_domain.tbl_sectional_draw_tension_r3;
+CREATE TRIGGER tg_sectional_draw_tension_r3
+    BEFORE INSERT OR UPDATE
