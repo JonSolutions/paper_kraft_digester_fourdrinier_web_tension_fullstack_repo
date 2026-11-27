@@ -484,3 +484,4 @@ components:
           type: "number"
           default: 0.02
     DilutionWaterProfilerResponse:
+      type: "object"
