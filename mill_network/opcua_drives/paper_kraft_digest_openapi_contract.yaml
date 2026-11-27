@@ -497,3 +497,7 @@ components:
           default: 0.004
         regime:
           type: "string"
+    FormingBoardWaterLineFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
