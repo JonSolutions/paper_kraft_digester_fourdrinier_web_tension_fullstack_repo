@@ -52,3 +52,4 @@ CREATE OR REPLACE FUNCTION
     paper_kraft_dige_domain.fn_guard_fourdrinier_vacuum_foil_r2()
 RETURNS TRIGGER AS $$
 DECLARE
+    v_rel_err DOUBLE PRECISION;
