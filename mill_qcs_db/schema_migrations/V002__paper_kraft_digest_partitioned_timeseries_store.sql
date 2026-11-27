@@ -63,3 +63,7 @@ BEGIN
 END;
 $$ LANGUAGE plpgsql;
 
+DROP TRIGGER IF EXISTS tg_fourdrinier_vacuum_foil_r2
+    ON paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2;
+CREATE TRIGGER tg_fourdrinier_vacuum_foil_r2
+    BEFORE INSERT OR UPDATE
