@@ -403,3 +403,15 @@ paths:
           schema:
             type: "string"
         - name: "window_size"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            default: 64
+      responses:
+        "200":
+          description: "Deterministic state vector for TwoDrumSlitterWinder"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TwoDrumSlitterWinderResponse"
