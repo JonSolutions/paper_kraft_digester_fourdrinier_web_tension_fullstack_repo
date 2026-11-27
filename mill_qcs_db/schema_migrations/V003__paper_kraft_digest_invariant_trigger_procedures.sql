@@ -52,3 +52,6 @@ CREATE OR REPLACE FUNCTION
     paper_kraft_dige_domain.fn_guard_sectional_draw_tension_r3()
 RETURNS TRIGGER AS $$
 DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.web_tension_n_per_m - (340.0)) / GREATEST(ABS(340.0), 1e-6);
