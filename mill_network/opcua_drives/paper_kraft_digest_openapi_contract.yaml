@@ -468,3 +468,4 @@ components:
       required:
         - "facility_node_id"
         - "timestamp_ms"
+        - "jet_to_wire_ratio"
