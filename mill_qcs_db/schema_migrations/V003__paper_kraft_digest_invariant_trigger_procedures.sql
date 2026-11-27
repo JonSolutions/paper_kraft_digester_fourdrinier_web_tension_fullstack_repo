@@ -72,3 +72,9 @@ CREATE TRIGGER tg_sectional_draw_tension_r3
     EXECUTE FUNCTION
         paper_kraft_dige_domain.fn_guard_sectional_draw_tension_r3();
 
+INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    web_tension_n_per_m, draw_strain_epsilon_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-VISCOE-R3-001', 1763600300200, 'REDUNDANT_VOTING',
