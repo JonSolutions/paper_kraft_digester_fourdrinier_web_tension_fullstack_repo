@@ -56,3 +56,4 @@ DECLARE
 BEGIN
     v_rel_err := ABS(NEW.web_tension_n_per_m - (340.0)) / GREATEST(ABS(340.0), 1e-6);
     IF v_rel_err > 756.000000 THEN
+        NEW.trip_breaker_engaged := TRUE;
