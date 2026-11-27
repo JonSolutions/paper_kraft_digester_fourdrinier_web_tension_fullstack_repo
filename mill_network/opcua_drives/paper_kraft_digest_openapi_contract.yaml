@@ -514,3 +514,6 @@ components:
           default: 82.4
         freeness_csf_ml:
           type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
