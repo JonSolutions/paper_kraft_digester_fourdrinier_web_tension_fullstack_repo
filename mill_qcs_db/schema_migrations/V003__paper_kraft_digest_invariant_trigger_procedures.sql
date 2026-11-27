@@ -70,3 +70,4 @@ CREATE TRIGGER tg_sectional_draw_tension_r3
     ON paper_kraft_dige_domain.tbl_sectional_draw_tension_r3
     FOR EACH ROW
     EXECUTE FUNCTION
+        paper_kraft_dige_domain.fn_guard_sectional_draw_tension_r3();
