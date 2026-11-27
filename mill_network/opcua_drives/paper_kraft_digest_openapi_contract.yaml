@@ -427,3 +427,7 @@ paths:
       responses:
         "202":
           description: "Frame accepted into EKF solver pipeline"
+components:
+  schemas:
+    IsothermalCookingZoneFrameRequest:
+      type: "object"
