@@ -424,3 +424,6 @@ paths:
           application/json:
             schema:
               $ref: "#/components/schemas/TwoDrumSlitterWinderFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
