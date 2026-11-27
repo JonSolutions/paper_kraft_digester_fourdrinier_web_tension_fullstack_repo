@@ -415,3 +415,12 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/TwoDrumSlitterWinderResponse"
+    post:
+      operationId: "ingestTwoDrumSlitterWinderFrame"
+      summary: "Ingest high-rate sensor frame for TwoDrumSlitterWinder"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TwoDrumSlitterWinderFrameRequest"
