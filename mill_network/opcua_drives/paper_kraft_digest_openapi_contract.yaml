@@ -433,3 +433,6 @@ components:
       type: "object"
       required:
         - "facility_node_id"
+        - "timestamp_ms"
+        - "vroom_h_factor_accum"
+        - "blowline_kappa_number"
