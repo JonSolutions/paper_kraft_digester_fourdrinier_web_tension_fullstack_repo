@@ -501,3 +501,5 @@ components:
       type: "object"
       required:
         - "facility_node_id"
+        - "timestamp_ms"
+        - "first_pass_retention_pct"
