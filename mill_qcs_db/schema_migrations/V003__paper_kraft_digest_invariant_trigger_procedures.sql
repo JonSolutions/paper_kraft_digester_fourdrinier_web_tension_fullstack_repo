@@ -51,3 +51,4 @@ GROUP BY station_code, operating_mode;
 CREATE OR REPLACE FUNCTION
     paper_kraft_dige_domain.fn_guard_sectional_draw_tension_r3()
 RETURNS TRIGGER AS $$
+DECLARE
