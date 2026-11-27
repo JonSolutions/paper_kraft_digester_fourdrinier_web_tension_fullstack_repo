@@ -60,3 +60,4 @@ BEGIN
         NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
     END IF;
     RETURN NEW;
+END;
