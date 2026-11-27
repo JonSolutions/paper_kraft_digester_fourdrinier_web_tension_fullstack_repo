@@ -495,3 +495,5 @@ components:
         tolerance_band:
           type: "number"
           default: 0.004
+        regime:
+          type: "string"
