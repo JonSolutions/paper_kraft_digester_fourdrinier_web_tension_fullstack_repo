@@ -444,3 +444,19 @@ components:
         vroom_h_factor_accum:
           type: "number"
           default: 24.5
+        blowline_kappa_number:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    IsothermalCookingZoneResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
