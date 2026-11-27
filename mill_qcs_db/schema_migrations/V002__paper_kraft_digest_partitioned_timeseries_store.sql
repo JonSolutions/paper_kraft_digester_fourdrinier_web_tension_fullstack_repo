@@ -54,3 +54,4 @@ RETURNS TRIGGER AS $$
 DECLARE
     v_rel_err DOUBLE PRECISION;
 BEGIN
+    v_rel_err := ABS(NEW.first_pass_retention_pct - (82.4)) / GREATEST(ABS(82.4), 1e-6);
