@@ -546,3 +546,5 @@ components:
         couch_solids_dryness_pct:
           type: "number"
           default: 48.5
+        linear_nip_load_kn_m:
+          type: "number"
