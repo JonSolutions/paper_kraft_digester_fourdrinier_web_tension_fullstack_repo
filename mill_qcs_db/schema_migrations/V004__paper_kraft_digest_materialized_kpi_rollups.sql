@@ -287,3 +287,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     'STN-TRAVER-R4-024', 1763600404800, 'REDUNDANT_VOTING',
     74.929383, 13.184764, -0.070617,
     0.2825, FALSE, 'sha256:paper_kr_qcs_kryp_r4_024'
+);
