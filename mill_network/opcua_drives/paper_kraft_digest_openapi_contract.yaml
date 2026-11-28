@@ -543,3 +543,6 @@ components:
           type: "string"
         timestamp_ms:
           type: "integer"
+        couch_solids_dryness_pct:
+          type: "number"
+          default: 48.5
