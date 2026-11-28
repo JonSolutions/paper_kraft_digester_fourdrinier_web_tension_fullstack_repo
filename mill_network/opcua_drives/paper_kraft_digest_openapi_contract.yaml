@@ -526,3 +526,18 @@ components:
           type: "number"
         mahalanobis_distance:
           type: "number"
+        tolerance_band:
+          type: "number"
+          default: 0.45
+        regime:
+          type: "string"
+    ExtendedNipFeltPressFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "couch_solids_dryness_pct"
+        - "linear_nip_load_kn_m"
+      properties:
+        facility_node_id:
+          type: "string"
