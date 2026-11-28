@@ -288,3 +288,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     74.929383, 13.184764, -0.070617,
     0.2825, FALSE, 'sha256:paper_kr_qcs_kryp_r4_024'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    conditioned_grammage_gsm, moisture_streak_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
