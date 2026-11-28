@@ -89,3 +89,12 @@ INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
     'STN-VISCOE-R3-002', 1763600300400, 'BOUNDARY_GUARD',
     337.620598, 53.184627, -2.379402,
     0.5665, FALSE, 'sha256:paper_kr_sectiona_r3_002'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    web_tension_n_per_m, draw_strain_epsilon_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-VISCOE-R3-003', 1763600300600, 'STEADY_NOMINAL',
+    337.280471, 53.096025, -2.719529,
+    0.6475, FALSE, 'sha256:paper_kr_sectiona_r3_003'
