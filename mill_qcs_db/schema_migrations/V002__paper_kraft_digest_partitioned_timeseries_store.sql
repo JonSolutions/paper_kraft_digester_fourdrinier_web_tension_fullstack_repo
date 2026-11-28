@@ -117,3 +117,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
     82.119515, 14.330121, -0.280485,
     0.6233, FALSE, 'sha256:paper_kr_fourdrin_r2_005'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
