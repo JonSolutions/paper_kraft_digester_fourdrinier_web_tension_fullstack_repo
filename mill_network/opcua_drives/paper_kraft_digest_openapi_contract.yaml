@@ -548,3 +548,13 @@ components:
           default: 48.5
         linear_nip_load_kn_m:
           type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    ExtendedNipFeltPressResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
