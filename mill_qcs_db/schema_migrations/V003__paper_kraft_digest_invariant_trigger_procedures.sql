@@ -108,3 +108,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
     337.890353, 52.992262, -2.109647,
     0.5023, FALSE, 'sha256:paper_kr_sectiona_r3_004'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    web_tension_n_per_m, draw_strain_epsilon_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
