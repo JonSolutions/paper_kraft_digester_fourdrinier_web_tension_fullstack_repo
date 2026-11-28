@@ -106,3 +106,14 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
 ) VALUES (
     'STN-SMELTR-R5-004', 1763600500800, 'HARMONIC_MITIGATION',
     94.616832, 16.172638, 0.116832,
+    0.5842, FALSE, 'sha256:paper_kr_tomlinso_r5_004'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    sulfidity_white_liquor, reduction_efficiency_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SMELTR-R5-005', 1763600501000, 'REDUNDANT_VOTING',
+    94.628617, 16.141344, 0.128617,
+    0.6431, FALSE, 'sha256:paper_kr_tomlinso_r5_005'
+);
