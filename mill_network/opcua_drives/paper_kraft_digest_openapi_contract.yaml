@@ -571,3 +571,4 @@ components:
         - "facility_node_id"
         - "timestamp_ms"
         - "web_tension_n_per_m"
+        - "draw_strain_epsilon_pct"
