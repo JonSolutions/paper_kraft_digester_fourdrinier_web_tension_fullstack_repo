@@ -585,3 +585,5 @@ components:
         harmonic_distortion_ratio:
           type: "number"
           default: 0.02
+    ViscoelasticWebSpanResponse:
+      type: "object"
