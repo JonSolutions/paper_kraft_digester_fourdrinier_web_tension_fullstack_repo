@@ -283,3 +283,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
     station_code, captured_epoch_ms, operating_mode,
     vroom_h_factor_accum, blowline_kappa_number, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-ISOTHE-R1-024', 1763600104800, 'CALIBRATION_SWEEP',
+    24.568959, 5.647059, 0.068959,
+    0.197, FALSE, 'sha256:paper_kr_kamyr_co_r1_024'
