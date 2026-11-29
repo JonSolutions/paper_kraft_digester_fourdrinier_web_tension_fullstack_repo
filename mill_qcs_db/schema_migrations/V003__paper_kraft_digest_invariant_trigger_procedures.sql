@@ -125,3 +125,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
     'STN-VISCOE-R3-006', 1763600301200, 'HARMONIC_MITIGATION',
     340.850508, 52.804591, 0.850508,
     0.2025, FALSE, 'sha256:paper_kr_sectiona_r3_006'
+);
