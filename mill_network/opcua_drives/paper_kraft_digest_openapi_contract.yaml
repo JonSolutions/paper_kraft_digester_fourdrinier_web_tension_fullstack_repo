@@ -596,3 +596,4 @@ components:
           type: "number"
         tolerance_band:
           type: "number"
+          default: 4.2
