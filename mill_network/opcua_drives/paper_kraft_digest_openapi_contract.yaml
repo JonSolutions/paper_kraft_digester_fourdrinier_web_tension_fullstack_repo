@@ -587,3 +587,8 @@ components:
           default: 0.02
     ViscoelasticWebSpanResponse:
       type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
