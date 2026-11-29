@@ -141,3 +141,5 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
 ) VALUES (
     'STN-SMELTR-R5-008', 1763600501600, 'CALIBRATION_SWEEP',
+    94.452358, 16.094263, -0.047642,
+    0.2382, FALSE, 'sha256:paper_kr_tomlinso_r5_008'
