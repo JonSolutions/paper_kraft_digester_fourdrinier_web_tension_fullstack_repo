@@ -647,3 +647,4 @@ components:
           type: "integer"
         conditioned_grammage_gsm:
           type: "number"
+          default: 75.0
