@@ -606,3 +606,6 @@ components:
         - "timestamp_ms"
         - "pocket_humidity_g_kg"
         - "evaporation_rate_kg_m2h"
+      properties:
+        facility_node_id:
+          type: "string"
