@@ -613,3 +613,4 @@ components:
           type: "integer"
         pocket_humidity_g_kg:
           type: "number"
+          default: 38.0
