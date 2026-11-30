@@ -634,3 +634,12 @@ components:
         regime:
           type: "string"
     TraversingBasisScannerFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "conditioned_grammage_gsm"
+        - "moisture_streak_pct"
+      properties:
+        facility_node_id:
+          type: "string"
