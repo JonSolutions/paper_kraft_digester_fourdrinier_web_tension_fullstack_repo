@@ -614,3 +614,19 @@ components:
         pocket_humidity_g_kg:
           type: "number"
           default: 38.0
+        evaporation_rate_kg_m2h:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    SteamHeatedDryerCanResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
