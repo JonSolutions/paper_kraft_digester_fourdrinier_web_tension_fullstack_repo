@@ -631,3 +631,6 @@ components:
         tolerance_band:
           type: "number"
           default: 0.5
+        regime:
+          type: "string"
+    TraversingBasisScannerFrameRequest:
