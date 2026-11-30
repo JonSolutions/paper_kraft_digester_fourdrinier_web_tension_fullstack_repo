@@ -650,3 +650,18 @@ components:
           default: 75.0
         moisture_streak_pct:
           type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    TraversingBasisScannerResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 0.25
