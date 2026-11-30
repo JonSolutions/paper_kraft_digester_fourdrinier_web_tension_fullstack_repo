@@ -648,3 +648,5 @@ components:
         conditioned_grammage_gsm:
           type: "number"
           default: 75.0
+        moisture_streak_pct:
+          type: "number"
