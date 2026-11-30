@@ -667,3 +667,5 @@ components:
           default: 0.25
         regime:
           type: "string"
+    SevenEffectFallingFilmFrameRequest:
+      type: "object"
