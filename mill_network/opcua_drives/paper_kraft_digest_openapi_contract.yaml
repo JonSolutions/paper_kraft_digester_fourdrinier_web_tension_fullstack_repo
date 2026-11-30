@@ -671,3 +671,14 @@ components:
       type: "object"
       required:
         - "facility_node_id"
+        - "timestamp_ms"
+        - "firing_solids_wt_pct"
+        - "tall_oil_soap_skimmed"
+      properties:
+        facility_node_id:
+          type: "string"
+        timestamp_ms:
+          type: "integer"
+        firing_solids_wt_pct:
+          type: "number"
+          default: 74.2
