@@ -130,3 +130,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
     station_code, captured_epoch_ms, operating_mode,
     first_pass_retention_pct, freeness_csf_ml, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-FORMIN-R2-007', 1763600201400, 'HARMONIC_MITIGATION',
+    82.375696, 14.292348, -0.024304,
+    0.054, FALSE, 'sha256:paper_kr_fourdrin_r2_007'
