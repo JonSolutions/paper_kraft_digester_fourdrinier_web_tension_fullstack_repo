@@ -669,3 +669,5 @@ components:
           type: "string"
     SevenEffectFallingFilmFrameRequest:
       type: "object"
+      required:
+        - "facility_node_id"
