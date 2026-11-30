@@ -597,3 +597,12 @@ components:
         tolerance_band:
           type: "number"
           default: 4.2
+        regime:
+          type: "string"
+    SteamHeatedDryerCanFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "pocket_humidity_g_kg"
+        - "evaporation_rate_kg_m2h"
