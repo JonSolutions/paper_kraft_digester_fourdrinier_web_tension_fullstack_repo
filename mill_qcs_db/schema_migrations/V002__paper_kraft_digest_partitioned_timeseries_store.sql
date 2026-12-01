@@ -153,3 +153,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
     82.662872, 14.295613, 0.262872,
     0.5842, FALSE, 'sha256:paper_kr_fourdrin_r2_009'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
+    station_code, captured_epoch_ms, operating_mode,
+    first_pass_retention_pct, freeness_csf_ml, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
