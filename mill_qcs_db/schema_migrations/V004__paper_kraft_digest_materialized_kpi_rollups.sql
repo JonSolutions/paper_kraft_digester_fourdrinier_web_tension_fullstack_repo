@@ -386,3 +386,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     'STN-TRAVER-R4-035', 1763600407000, 'HARMONIC_MITIGATION',
     74.978493, 13.259059, -0.021507,
     0.086, FALSE, 'sha256:paper_kr_qcs_kryp_r4_035'
+);
