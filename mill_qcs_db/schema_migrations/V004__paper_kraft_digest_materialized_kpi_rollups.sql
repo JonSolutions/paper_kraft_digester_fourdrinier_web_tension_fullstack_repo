@@ -422,3 +422,4 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_black_liquor_evaporator_r
     recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT ck_black_liquor_evaporator_r4_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_black_liquor_evaporator_r4_z CHECK (normalized_z_score >= 0.0)
+);
