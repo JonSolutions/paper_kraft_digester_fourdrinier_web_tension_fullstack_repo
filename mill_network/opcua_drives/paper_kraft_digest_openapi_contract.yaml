@@ -715,3 +715,8 @@ components:
           type: "integer"
         sulfidity_white_liquor:
           type: "number"
+          default: 94.5
+        reduction_efficiency_pct:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
