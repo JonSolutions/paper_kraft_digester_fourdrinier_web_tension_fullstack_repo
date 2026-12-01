@@ -706,3 +706,5 @@ components:
       required:
         - "facility_node_id"
         - "timestamp_ms"
+        - "sulfidity_white_liquor"
+        - "reduction_efficiency_pct"
