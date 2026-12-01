@@ -161,3 +161,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
     'STN-FORMIN-R2-010', 1763600202000, 'STEADY_NOMINAL',
     82.689387, 14.313068, 0.289387,
     0.6431, FALSE, 'sha256:paper_kr_fourdrin_r2_010'
+);
