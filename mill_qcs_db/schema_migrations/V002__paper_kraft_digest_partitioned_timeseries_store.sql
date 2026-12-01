@@ -166,3 +166,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_fourdrinier_vacuum_foil_r2 (
     station_code, captured_epoch_ms, operating_mode,
     first_pass_retention_pct, freeness_csf_ml, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-FORMIN-R2-011', 1763600202200, 'CALIBRATION_SWEEP',
+    82.614811, 14.337933, 0.214811,
+    0.4774, FALSE, 'sha256:paper_kr_fourdrin_r2_011'
