@@ -682,3 +682,17 @@ components:
         firing_solids_wt_pct:
           type: "number"
           default: 74.2
+        tall_oil_soap_skimmed:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    SevenEffectFallingFilmResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
