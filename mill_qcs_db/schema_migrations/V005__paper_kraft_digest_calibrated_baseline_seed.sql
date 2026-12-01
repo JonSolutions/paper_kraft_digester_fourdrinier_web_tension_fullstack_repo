@@ -269,3 +269,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     'STN-SMELTR-R5-022', 1763600504400, 'HARMONIC_MITIGATION',
     94.421372, 16.109403, -0.078628,
     0.3931, FALSE, 'sha256:paper_kr_tomlinso_r5_022'
+);
