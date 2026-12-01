@@ -699,3 +699,10 @@ components:
         tolerance_band:
           type: "number"
           default: 0.35
+        regime:
+          type: "string"
+    SmeltRecoveryBoilerFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
