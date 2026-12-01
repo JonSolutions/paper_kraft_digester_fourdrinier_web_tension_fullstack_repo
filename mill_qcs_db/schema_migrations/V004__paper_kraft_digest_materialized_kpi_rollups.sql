@@ -423,3 +423,10 @@ CREATE TABLE IF NOT EXISTS paper_kraft_dige_domain.tbl_black_liquor_evaporator_r
     CONSTRAINT ck_black_liquor_evaporator_r4_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_black_liquor_evaporator_r4_z CHECK (normalized_z_score >= 0.0)
 );
+
+CREATE INDEX IF NOT EXISTS ix_black_liquor_evaporator_r4_station_ts
+    ON paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_black_liquor_evaporator_r4_breaker
+    ON paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4
