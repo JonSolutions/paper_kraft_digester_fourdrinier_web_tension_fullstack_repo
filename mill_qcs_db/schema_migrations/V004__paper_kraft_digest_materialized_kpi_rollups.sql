@@ -404,3 +404,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     'STN-TRAVER-R4-037', 1763600407400, 'BOUNDARY_GUARD',
     75.142331, 13.209233, 0.142331,
     0.5693, FALSE, 'sha256:paper_kr_qcs_kryp_r4_037'
+);
