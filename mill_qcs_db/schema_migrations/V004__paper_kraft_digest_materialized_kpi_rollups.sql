@@ -373,3 +373,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_qcs_krypton_beta_gauge_r4 (
     station_code, captured_epoch_ms, operating_mode,
     conditioned_grammage_gsm, moisture_streak_pct, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TRAVER-R4-034', 1763600406800, 'DYNAMIC_LOAD_STEP',
+    74.891302, 13.2839, -0.108698,
+    0.4348, FALSE, 'sha256:paper_kr_qcs_kryp_r4_034'
