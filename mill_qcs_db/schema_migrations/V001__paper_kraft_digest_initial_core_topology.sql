@@ -351,3 +351,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
     24.655147, 5.702983, 0.155147,
     0.4433, FALSE, 'sha256:paper_kr_kamyr_co_r1_031'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
