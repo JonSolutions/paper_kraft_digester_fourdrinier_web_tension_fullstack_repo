@@ -450,3 +450,4 @@ GROUP BY station_code, operating_mode;
 CREATE OR REPLACE FUNCTION
     paper_kraft_dige_domain.fn_guard_black_liquor_evaporator_r4()
 RETURNS TRIGGER AS $$
+DECLARE
