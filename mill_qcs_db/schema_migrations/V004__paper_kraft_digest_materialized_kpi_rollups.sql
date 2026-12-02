@@ -430,3 +430,17 @@ CREATE INDEX IF NOT EXISTS ix_black_liquor_evaporator_r4_station_ts
 
 CREATE INDEX IF NOT EXISTS ix_black_liquor_evaporator_r4_breaker
     ON paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4
+    (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    paper_kraft_dige_rollup.vw_black_liquor_evaporator_r4_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(firing_solids_wt_pct) AS avg_firing_solids_wt_pct,
+    STDDEV_POP(firing_solids_wt_pct) AS sd_firing_solids_wt_pct,
+    AVG(tall_oil_soap_skimmed) AS avg_tall_oil_soap_skimmed,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
