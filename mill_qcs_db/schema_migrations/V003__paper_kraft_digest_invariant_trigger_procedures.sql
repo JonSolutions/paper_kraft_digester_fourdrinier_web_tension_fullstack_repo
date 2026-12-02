@@ -170,3 +170,26 @@ INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
     'STN-VISCOE-R3-011', 1763600302200, 'DYNAMIC_LOAD_STEP',
     339.524088, 52.918557, -0.475912,
     0.1133, FALSE, 'sha256:paper_kr_sectiona_r3_011'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    web_tension_n_per_m, draw_strain_epsilon_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-VISCOE-R3-012', 1763600302400, 'HARMONIC_MITIGATION',
+    338.089342, 53.023187, -1.910658,
+    0.4549, FALSE, 'sha256:paper_kr_sectiona_r3_012'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    web_tension_n_per_m, draw_strain_epsilon_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-VISCOE-R3-013', 1763600302600, 'REDUNDANT_VOTING',
+    337.322044, 53.124157, -2.677956,
+    0.6376, FALSE, 'sha256:paper_kr_sectiona_r3_013'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    web_tension_n_per_m, draw_strain_epsilon_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
