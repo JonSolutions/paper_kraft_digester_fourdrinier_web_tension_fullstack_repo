@@ -451,3 +451,17 @@ CREATE OR REPLACE FUNCTION
     paper_kraft_dige_domain.fn_guard_black_liquor_evaporator_r4()
 RETURNS TRIGGER AS $$
 DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.firing_solids_wt_pct - (74.2)) / GREATEST(ABS(74.2), 1e-6);
+    IF v_rel_err > 63.000000 THEN
+        NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_black_liquor_evaporator_r4
+    ON paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4;
+CREATE TRIGGER tg_black_liquor_evaporator_r4
