@@ -444,3 +444,8 @@ SELECT
     AVG(tall_oil_soap_skimmed) AS avg_tall_oil_soap_skimmed,
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4
+GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
+    paper_kraft_dige_domain.fn_guard_black_liquor_evaporator_r4()
