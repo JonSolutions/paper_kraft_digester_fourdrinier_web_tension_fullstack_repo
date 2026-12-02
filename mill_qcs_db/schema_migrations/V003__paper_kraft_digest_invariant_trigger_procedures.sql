@@ -215,3 +215,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_sectional_draw_tension_r3 (
     'STN-VISCOE-R3-016', 1763600303200, 'CALIBRATION_SWEEP',
     340.091791, 53.263194, 0.091791,
     0.0219, FALSE, 'sha256:paper_kr_sectiona_r3_016'
+);
