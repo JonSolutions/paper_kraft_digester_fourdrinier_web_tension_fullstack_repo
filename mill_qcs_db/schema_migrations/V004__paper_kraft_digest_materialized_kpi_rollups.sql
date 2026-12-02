@@ -465,3 +465,8 @@ $$ LANGUAGE plpgsql;
 DROP TRIGGER IF EXISTS tg_black_liquor_evaporator_r4
     ON paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4;
 CREATE TRIGGER tg_black_liquor_evaporator_r4
+    BEFORE INSERT OR UPDATE
+    ON paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4
+    FOR EACH ROW
+    EXECUTE FUNCTION
+        paper_kraft_dige_domain.fn_guard_black_liquor_evaporator_r4();
