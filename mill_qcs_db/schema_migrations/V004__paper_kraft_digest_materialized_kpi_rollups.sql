@@ -533,3 +533,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4 (
     'STN-SEVENE-R4-007', 1763600401400, 'BOUNDARY_GUARD',
     74.414016, 13.068143, 0.214016,
     0.6115, FALSE, 'sha256:paper_kr_black_li_r4_007'
+);
