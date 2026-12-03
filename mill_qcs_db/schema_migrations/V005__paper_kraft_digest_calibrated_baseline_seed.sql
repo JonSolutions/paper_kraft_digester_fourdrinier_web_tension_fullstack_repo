@@ -396,3 +396,10 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     94.629304, 16.153987, 0.129304,
     0.6465, FALSE, 'sha256:paper_kr_tomlinso_r5_036'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    sulfidity_white_liquor, reduction_efficiency_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SMELTR-R5-037', 1763600507400, 'STEADY_NOMINAL',
+    94.614305, 16.125233, 0.114305,
