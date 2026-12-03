@@ -515,3 +515,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4 (
     'STN-SEVENE-R4-005', 1763600401000, 'HARMONIC_MITIGATION',
     74.349464, 13.10268, 0.149464,
     0.427, FALSE, 'sha256:paper_kr_black_li_r4_005'
+);
