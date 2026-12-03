@@ -369,3 +369,12 @@ INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
     24.711301, 5.697867, 0.211301,
     0.6037, FALSE, 'sha256:paper_kr_kamyr_co_r1_033'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    vroom_h_factor_accum, blowline_kappa_number, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-ISOTHE-R1-034', 1763600106800, 'BOUNDARY_GUARD',
+    24.626789, 5.68952, 0.126789,
+    0.3623, FALSE, 'sha256:paper_kr_kamyr_co_r1_034'
+);
