@@ -529,3 +529,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4 (
     station_code, captured_epoch_ms, operating_mode,
     firing_solids_wt_pct, tall_oil_soap_skimmed, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SEVENE-R4-007', 1763600401400, 'BOUNDARY_GUARD',
+    74.414016, 13.068143, 0.214016,
+    0.6115, FALSE, 'sha256:paper_kr_black_li_r4_007'
