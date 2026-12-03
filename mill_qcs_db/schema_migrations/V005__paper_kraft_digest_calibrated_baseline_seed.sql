@@ -342,3 +342,7 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     94.389991, 16.243247, -0.110009,
     0.55, FALSE, 'sha256:paper_kr_tomlinso_r5_030'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    sulfidity_white_liquor, reduction_efficiency_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
