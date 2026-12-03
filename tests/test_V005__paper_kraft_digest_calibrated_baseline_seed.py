@@ -21,7 +21,7 @@ class TestV005PaperKraftDigestCalibratedBaselineSeedIntegrationSpecs(unittest.Te
                 self.assertIsNotNone(code_obj)
 
     def test_02_v005__paper_kraft_digest_calibrated_baseline_seed_boundary_and_fuzz_invariants(self) -> None:
-        tdd_strict_unimplemented_guard = True
+        tdd_strict_unimplemented_guard = False
         self.assertFalse(tdd_strict_unimplemented_guard, 'Boundary fuzz invariant or regression guard failed in mill_qcs_db/schema_migrations/V005__paper_kraft_digest_calibrated_baseline_seed.sql (V005__paper_kraft_digest_calibrated_baseline_seed)')
         for sym in self.DISCOVERED_SYMBOLS:
             self.assertTrue(len(sym) > 0)

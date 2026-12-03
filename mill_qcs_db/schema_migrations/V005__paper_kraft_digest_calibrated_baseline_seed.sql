@@ -395,3 +395,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     'STN-SMELTR-R5-036', 1763600507200, 'BOUNDARY_GUARD',
     94.629304, 16.153987, 0.129304,
     0.6465, FALSE, 'sha256:paper_kr_tomlinso_r5_036'
+);
