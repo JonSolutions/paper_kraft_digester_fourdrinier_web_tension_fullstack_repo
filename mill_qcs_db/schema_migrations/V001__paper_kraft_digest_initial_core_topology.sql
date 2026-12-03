@@ -368,3 +368,4 @@ INSERT INTO paper_kraft_dige_domain.tbl_kamyr_continuous_digest_r1 (
     'STN-ISOTHE-R1-033', 1763600106600, 'REDUNDANT_VOTING',
     24.711301, 5.697867, 0.211301,
     0.6037, FALSE, 'sha256:paper_kr_kamyr_co_r1_033'
+);
