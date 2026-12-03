@@ -296,3 +296,22 @@ INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
     'STN-SMELTR-R5-025', 1763600505000, 'STEADY_NOMINAL',
     94.618683, 16.10714, 0.118683,
     0.5934, FALSE, 'sha256:paper_kr_tomlinso_r5_025'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    sulfidity_white_liquor, reduction_efficiency_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SMELTR-R5-026', 1763600505200, 'CALIBRATION_SWEEP',
+    94.627908, 16.12963, 0.127908,
+    0.6395, FALSE, 'sha256:paper_kr_tomlinso_r5_026'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_tomlinson_recovery_boil_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    sulfidity_white_liquor, reduction_efficiency_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SMELTR-R5-027', 1763600505400, 'DYNAMIC_LOAD_STEP',
+    94.592451, 16.159284, 0.092451,
+    0.4623, FALSE, 'sha256:paper_kr_tomlinso_r5_027'
+);
