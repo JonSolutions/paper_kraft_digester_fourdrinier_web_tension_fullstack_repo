@@ -534,3 +534,18 @@ INSERT INTO paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4 (
     74.414016, 13.068143, 0.214016,
     0.6115, FALSE, 'sha256:paper_kr_black_li_r4_007'
 );
+INSERT INTO paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    firing_solids_wt_pct, tall_oil_soap_skimmed, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SEVENE-R4-008', 1763600401600, 'STEADY_NOMINAL',
+    74.333069, 13.064462, 0.133069,
+    0.3802, FALSE, 'sha256:paper_kr_black_li_r4_008'
+);
+INSERT INTO paper_kraft_dige_domain.tbl_black_liquor_evaporator_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    firing_solids_wt_pct, tall_oil_soap_skimmed, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-SEVENE-R4-009', 1763600401800, 'CALIBRATION_SWEEP',
